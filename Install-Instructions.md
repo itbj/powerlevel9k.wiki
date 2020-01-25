@@ -85,7 +85,7 @@ reference it in your `~/.zshrc`:
 
 To install this theme for use in
 [Oh-My-Zsh](https://github.com/robbyrussell/oh-my-zsh), clone this repository
-into your OMZ `custom/themes` directory.
+into your OMZ `custom/themes` directory. In Windows Subsystem for Linux(WSL), OMZ no 'custom' directory.CN{在Windows的WSL中，OMZ的目录没有customer, ~/.oh-my-zsh/themes/powerlevel9k}
 
     $ git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
 
